@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@types/node": "26.6.5",
-    "@types/react": "17.0.94",
+    "@types/react": "17.0.95",
     "classnames": "2.5.1",
     "prettier": "3.10.3",
     "typescript": "5.9.3"
